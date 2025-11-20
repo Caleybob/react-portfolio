@@ -5,7 +5,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import './App.css'
-import Contact from "./components/Contact";
+import Contact from "./components/contact";
 import MyImage from "./Images/1635170664351.jpg";
 import toDo from "./Images/todo.png";
 import blog from "./Images/blog.png";
